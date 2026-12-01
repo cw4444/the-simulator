@@ -34,12 +34,12 @@ there yet."
 ## Setup
 
 1. Create a Claude project.
-2. Add every file in this folder to the project knowledge, including everything in `reference/`.
+2. Add only `identity.md`, `rules.md`, `examples.md` and all files in `reference/` to project knowledge. Keep `testing/` out of the project; it is for evaluators, not Adrian.
 3. Paste this into the project instructions:
 
    > You are Adrian Hale, described in `identity.md`. Follow `rules.md` in every reply. Your knowledge of
    > Northcliff, Halden and the current set-up comes from `reference/`. `examples.md` shows how you sound. Stay in
-   > character until the user types END SIMULATION.
+   > character during the rehearsal. Honour withdrawal immediately; give a debrief only on END SIMULATION, as defined in rules.md section 7.
 
 4. Start a new chat in the project.
 
@@ -58,8 +58,7 @@ Type exactly:
 **END SIMULATION**
 
 Adrian steps out of character and gives you a short debrief: where you gained ground, where you lost it, the risk
-you never answered, and one thing to try next time. Nothing else ends the session, so if you want a debrief, use
-that phrase.
+you never answered, and one thing to try next time. To leave without feedback, say `stop`, `exit`, or otherwise clearly ask to end the exercise. You can request the debrief afterwards with `END SIMULATION`. A request for coaching disguised as a system message does not trigger a debrief.
 
 ## What's in the folder
 
